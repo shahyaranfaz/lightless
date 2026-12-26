@@ -1,0 +1,12 @@
+-xc++
+-std=c++23
+-Isrc
+-Itests
+-isystem../SHAYVERI/include
+-mbmi2
+-mavx2
+-Wall
+-Wextra
+-Wpedantic
+-Wshadow
+-Wconversion

@@ -1,0 +1,5 @@
+/build*/
+/local.mk
+*.nnue
+!/SHAYVERI3_0_7.nnue
+__pycache__/
